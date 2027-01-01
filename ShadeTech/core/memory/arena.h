@@ -1,6 +1,7 @@
 #pragma once
 
-#include <core/result.h>
+#if 0
+#include <core/functional/monads/result.h>
 #include <core/types.h>
 
 namespace shd {
@@ -86,3 +87,4 @@ public:
 };
 
 }
+#endif

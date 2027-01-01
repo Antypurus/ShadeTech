@@ -1,3 +1,4 @@
+#if 0
 #include "arena.h"
 
 #include <core/move.h>
@@ -55,3 +56,4 @@ Result<Arena, bool> Arena::CopyArenaUsingLibc()
 }
 
 }
+#endif

@@ -12,4 +12,10 @@ inline void* operator new(size_t /*not_used*/, void* ptr) noexcept
 
 namespace shd {
 
+template<typename ValueT, typename ErrorT>
+struct Result
+{
+
+};
+
 }
